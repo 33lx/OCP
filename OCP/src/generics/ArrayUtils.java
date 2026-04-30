@@ -14,6 +14,7 @@ public class ArrayUtils {
 	}
 	
 	public ArrayUtils() {};
+	public ArrayUtils(int x) {};
 
 	public static void main(String[] args) {
 		
