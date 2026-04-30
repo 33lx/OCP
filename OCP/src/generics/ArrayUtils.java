@@ -12,6 +12,8 @@ public class ArrayUtils {
 	public static <T> void printArray() {
 		
 	}
+	
+	public ArrayUtils() {};
 
 	public static void main(String[] args) {
 		
